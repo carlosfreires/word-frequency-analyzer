@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Word Frequency Analyzer | Analisador de Frequência de Palavras</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/themes.css">
+</head>
+<body>
+    <div class="floating-elements">
+        <div class="floating-element" style="width: 100px; height: 100px; top: 10%; left: 5%; animation-duration: 25s;"></div>
+        <div class="floating-element" style="width: 150px; height: 150px; top: 60%; left: 80%; animation-duration: 30s;"></div>
+        <div class="floating-element" style="width: 70px; height: 70px; top: 80%; left: 10%; animation-duration: 20s;"></div>
+        <div class="floating-element" style="width: 120px; height: 120px; top: 30%; left: 70%; animation-duration: 35s;"></div>
+    </div>
+
+    <div class="container">
+        <header>
+            <div class="logo">
+                <i class="fas fa-chart-bar"></i>
+                <span>Word Frequency Analyzer</span>
+            </div>
+            <button class="theme-toggle" id="themeToggle">
+                <i class="fas fa-moon"></i>
+            </button>
+        </header>
+
+        <section class="hero fade-in">
+            <h1>Analisador de Frequência de Palavras</h1>
+            <p class="subtitle">Descubra padrões linguísticos, identifique termos-chave e visualize dados textuais de forma interativa e elegante</p>
+        </section>
+
+        <main>
+            <section class="card fade-in">
+                <h2 class="card-title"><i class="fas fa-edit"></i> Insira seu texto</h2>
+                <div class="input-section">
+                    <div class="textarea-container">
+                        <textarea id="textInput" placeholder="Cole ou digite seu texto aqui..."></textarea>
+                        <div class="char-count" id="charCount">0 caracteres</div>
+                    </div>
+                    
+                    <div class="buttons">
+                        <button id="analyzeBtn" class="btn-primary pulse">
+                            <i class="fas fa-chart-pie"></i>
+                            Analisar Texto
+                        </button>
+                        <button id="clearBtn" class="btn-secondary">
+                            <i class="fas fa-broom"></i>
+                            Limpar
+                        </button>
+                        <button id="exampleBtn" class="btn-success">
+                            <i class="fas fa-lightbulb"></i>
+                            Texto de Exemplo
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <div class="loading" id="loadingIndicator">
+                <div class="spinner"></div>
+                <p>Processando seu texto...</p>
+            </div>
+
+            <div class="results-container" id="resultsContainer">
+                <section class="card">
+                    <h2 class="card-title"><i class="fas fa-chart-line"></i> Estatísticas do Texto</h2>
+                    <div class="stats-grid" id="textStats"></div>
+                </section>
+
+                <section class="card">
+                    <h2 class="card-title"><i class="fas fa-sort-amount-down"></i> Ranking de Frequência</h2>
+                    <div class="word-list" id="wordFrequencyList"></div>
+                </section>
+
+                <section class="card full-width">
+                    <div class="controls">
+                        <h2 class="card-title"><i class="fas fa-cloud"></i> Nuvem de Palavras</h2>
+                        <div class="slider-container">
+                            <span id="wordCountLabel">Máx. 50 palavras</span>
+                            <input type="range" min="10" max="100" value="50" class="slider" id="wordCountSlider">
+                        </div>
+                    </div>
+                    <div class="word-cloud-container" id="wordCloud"></div>
+                </section>
+            </div>
+
+            <div class="empty-state" id="emptyState">
+                <i class="fas fa-file-alt"></i>
+                <h3>Nenhum texto analisado</h3>
+                <p>Insira um texto e clique em "Analisar Texto" para ver os resultados</p>
+            </div>
+        </main>
+
+        <footer>
+            <p>© <span id="currentYear">2026</span> Carlos Freires · MIT</p>
+        </footer>
+    </div>
+
+    <script type="module" src="scripts/app.js"></script>
+</body>
+</html>

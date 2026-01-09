@@ -1,0 +1,7 @@
+.dark-mode {
+    --light: #1E1E2E;
+    --dark: #F8F9FF;
+    --card-bg: rgba(45, 43, 85, 0.8);
+    --gray: #A5A4C2;
+    --shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
